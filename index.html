@@ -38,7 +38,7 @@
    "alternateName": "Lazy Intercom: Family Intercom",
    "description": "Android household voice intercom. Hold a button, speak, and the message plays on the other family phones even with the screen off and headphones in. Also plays on Google Cast, DLNA / UPnP and Home Assistant speakers. Free download with one small ad banner; the Remove ads in-app purchase costs EUR 1.99.",
    "applicationCategory": "CommunicationApplication",
-   "operatingSystem": "Android 8.0 or newer",
+   "operatingSystem": "Android, iOS",
    "featureList": [
     "Voice messages that play on the other family phones with the screen off and earbuds in",
     "Full-screen Message from card with Got it, Play again and Reply",
@@ -56,6 +56,9 @@
    "url": "https://intercom.kalmarium.com/",
    "downloadUrl": "https://play.google.com/store/apps/details?id=com.kalmarium.lazyintercom&referrer=utm_source%3Dwebsite%26utm_medium%3Dhero",
    "installUrl": "https://play.google.com/store/apps/details?id=com.kalmarium.lazyintercom&referrer=utm_source%3Dwebsite%26utm_medium%3Dhero",
+   "sameAs": [
+    "https://apps.apple.com/app/id6846701653"
+   ],
    "image": "https://intercom.kalmarium.com/img/icon-192.png",
    "screenshot": [
     "https://intercom.kalmarium.com/img/shot-1.webp",
@@ -159,7 +162,7 @@
      "name": "Does it work with iPhone?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The app is Android only, and every phone that should receive messages needs it. People with an iPhone can still hear you when the message plays on Cast, DLNA or Home Assistant speakers."
+      "text": "Yes, there is an iPhone and iPad version on the App Store. It joins a household you set up on an Android phone and works while the app is open on screen; it does not receive messages in the background. iPhones can also hear you when the message plays on Cast, DLNA or Home Assistant speakers."
      }
     },
     {
@@ -250,6 +253,7 @@ nav a:hover{text-decoration:underline;color:var(--cream)}
 .badge{display:inline-flex;align-items:center;gap:12px;background:var(--charcoal);color:#fff;text-decoration:none;border:2px solid var(--mustard);border-radius:12px;padding:10px 20px 10px 16px;min-height:56px}
 .badge:hover{background:#000;color:#fff}
 .play-badge{display:inline-block;line-height:0}
+.app-badge{display:inline-block;line-height:0;border-radius:8px}
 .faqcta{margin:22px 0 0}
 .gcard a{font-weight:700}
 .badge svg{flex:none}
@@ -341,6 +345,7 @@ footer .more li{margin:0 0 4px}
       <h1>Lazy Intercom: the family intercom app for Android</h1>
       <p class="lead">Dinner is ready, and nobody has to shout up the stairs. Hold a button, speak, and your message plays on the other family phones, even with the screen off and headphones in.</p>
       <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.kalmarium.lazyintercom&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero" rel="noopener" aria-label="Get it on Google Play: Lazy Intercom"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" style="width:200px;height:auto"></a>
+      <a class="app-badge" href="https://apps.apple.com/app/id6846701653" rel="noopener"><img src="img/app-store-badge.svg" width="120" height="40" alt="Download Lazy Intercom on the App Store"></a>
       <p class="note">Free download. Android only. One small ad banner, or remove it once for EUR 1.99.</p>
     </div>
     <img class="hero-img" src="img/hero.webp" width="1536" height="1024" alt="Illustration of a cosy two-room home: a person cooking in the kitchen and a relaxed person in big headphones on a teal sofa, with coral sound ripples travelling across the wall between them." fetchpriority="high">
@@ -449,7 +454,7 @@ footer .more li{margin:0 0 4px}
   <div class="wrap">
     <h2>What it does not do</h2>
     <ul class="ticks">
-      <li>It is Android only. Family on iPhones can hear you on speakers (Cast, DLNA, Home Assistant), but cannot run the app.</li>
+      <li>The iPhone and iPad version works only while the app is open on screen: no background messages, no relay, and no Cast, DLNA or Home Assistant speakers on iOS. It joins a household you set up on an Android phone, and Android stays the main app.</li>
       <li>It is not a live walkie-talkie. You record a message and it is delivered; people reply when they can.</li>
       <li>Spotify Connect speakers and AirPlay do not work (see above).</li>
       <li>The away-from-home relay does not store messages for phones that are offline, and needs a free Azure account you create yourself.</li>
@@ -493,11 +498,11 @@ footer .more li{margin:0 0 4px}
     <details><summary>Can I use it away from home?</summary><p>Optionally. You can create your own free Azure Web PubSub resource and enter it in Settings, and messages then travel through that relay when phones are not on the same WiFi. The relay cannot read the messages. Limits: a phone that is offline when you send does not receive the message later, and the free tier has daily message limits. It suits people who are comfortable creating a free cloud resource.</p></details>
     <details><summary>Which speakers can play my messages?</summary><p>Google Cast devices, DLNA / UPnP renderers and Home Assistant media players. Home Assistant lights can also flash as a silent alert.</p></details>
     <details><summary>Does it work with Spotify speakers or AirPlay?</summary><p>No to both, to be upfront. Spotify gives apps no way to play other audio on a Spotify Connect speaker, and AirPlay is not supported. If the same device also speaks Cast or DLNA, or is available in Home Assistant, it can still work that way.</p></details>
-    <details><summary>Does it work with iPhone?</summary><p>The app is Android only, and every phone that should receive messages needs it. People with an iPhone can still hear you when the message plays on Cast, DLNA or Home Assistant speakers.</p></details>
+    <details><summary>Does it work with iPhone?</summary><p>Yes, there is an iPhone and iPad version on <a href="https://apps.apple.com/app/id6846701653">the App Store</a>. It joins a household you set up on an Android phone and works while the app is open on screen; it does not receive messages in the background. iPhones can also hear you when the message plays on Cast, DLNA or Home Assistant speakers.</p></details>
     <details><summary>Will it buzz my smartwatch?</summary><p>Each message also posts a normal Android notification, so a watch that mirrors phone notifications can buzz too. Results depend on your watch and its settings, and watches have not been tested on real hardware yet.</p></details>
     <details><summary>How much does Lazy Intercom cost?</summary><p>The download is free and shows one small ad banner on the main screens, never on the incoming-message card. A one-time in-app purchase, Remove ads, costs EUR 1.99. There is no subscription.</p></details>
     <details><summary>How well tested is it?</summary><p>Lazy Intercom is new. It has been tested on an Android emulator and against simulated speakers. Testing on real phones, speakers and watches is ongoing, so some models may need tweaks. If something does not work for you, email <a href="mailto:kalmariumservices@gmail.com">kalmariumservices@gmail.com</a> and we will look into it.</p></details>
-    <p class="faqcta"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.kalmarium.lazyintercom&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbottom" rel="noopener" aria-label="Get it on Google Play: Lazy Intercom"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" style="width:200px;height:auto" loading="lazy"></a></p>
+    <p class="faqcta"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.kalmarium.lazyintercom&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbottom" rel="noopener" aria-label="Get it on Google Play: Lazy Intercom"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" style="width:200px;height:auto" loading="lazy"></a> <a class="app-badge" href="https://apps.apple.com/app/id6846701653" rel="noopener"><img src="img/app-store-badge.svg" width="120" height="40" alt="Download Lazy Intercom on the App Store" loading="lazy"></a></p>
     <p class="related-app">If you like Lazy Intercom, try <a href="https://netcheck.kalmarium.com/?utm_source=lazy-intercom&amp;utm_medium=related">Ultimate Network Troubleshooter: WiFi analyzer and network tools</a>.</p>
   </div>
 </section>
